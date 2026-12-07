@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/google/go-github/v68 v68.0.0
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	gitlab.com/gitlab-org/api/client-go v1.46.0
